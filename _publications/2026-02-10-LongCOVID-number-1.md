@@ -5,6 +5,7 @@ category: manuscripts
 cv_section: collaboration
 cv_status: published
 cv_selected: true
+cv_author_rank: 3
 permalink: /publication/2026-02-10-LongCOVID-number-1
 excerpt: 'This paper investigated the spatiotemporal patterns of long COVID incidence.'
 date: 2026-02-10

@@ -108,7 +108,7 @@ Research Paper
     {% assign selected_publication_papers = selected_publication_papers | concat: status_papers %}
   {% endfor %}
   {% assign counter = selected_publication_papers | size %}
-  <ul class="cv-publications">{% for status in selected_publication_statuses %}{% assign status_papers = selected_papers | where: "cv_status", status %}{% for post in status_papers reversed %}
+  <ul class="cv-publications">{% for author_rank in (1..5) %}{% assign rank_papers = selected_publication_papers | where: "cv_author_rank", author_rank | sort: "date" | reverse %}{% for post in rank_papers %}
     <div class="publication-item">
       <span class="publication-number">({{ counter }})</span>
       {% include archive-single-cv-citation.html %}

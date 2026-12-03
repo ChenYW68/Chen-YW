@@ -5,6 +5,7 @@ category: manuscripts
 cv_section: collaboration
 cv_status: published
 cv_selected: true
+cv_author_rank: 5
 permalink: /publication/2023-07-01-network-number-4
 excerpt: 'This paper investigated social mixing and network characteristics of COVID-19 patients.'
 date: 2023-07-01
