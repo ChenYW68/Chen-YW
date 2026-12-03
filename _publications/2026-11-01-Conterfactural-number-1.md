@@ -6,6 +6,8 @@ cv_section: collaboration
 cv_status: published
 cv_selected: true
 cv_author_rank: 1
+cv_sort_year: '2026'
+cv_journal_priority: 50
 permalink: /publication/2025-08-01-Conterfactural-number-1
 excerpt: 'This paper investigated epidemiology of influenza using change-point detection and interrupted time-series models.'
 date: 2026-11-01

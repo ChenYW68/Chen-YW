@@ -31,6 +31,16 @@ citation: 'Complete citation with HTML formatting where needed'
 
 Use the exact title and complete author wording supplied in the paper or citation source. Preserve special characters, capitalization, accents, en dashes, and the paper's punctuation.
 
+Journal names in citations are bold italic, using `<strong><i>Journal Name</i></strong>`. If a paper is accepted in principle, keep that status in the citation, for example `<strong><i>Nature Communications</i></strong> <strong><i>(accepted in principle)</i></strong>`.
+
+Append Chen Y's author position and total author count to every citation as `(rank/total)`, with no trailing period after the parenthesis. For example, `(1/12)` means Chen Y is the first of twelve authors.
+
+For confirmed co-first authors, use a superscript dagger in the author list: `Chen Y<sup>†</sup>`. The CV legend is:
+
+```html
+<sup>†</sup><em>Co-first author</em>; * <em>Corresponding author</em>.
+```
+
 For published papers, write every author in the citation; do not use `et al.`. Mark each confirmed corresponding author with `*`. Do not infer corresponding authors from author order. The CV panel includes the note `* denotes corresponding author`.
 
 Add `excerpt` when a concise description is available. Add `bibtexurl` and `slidesurl` only when valid resources exist. Do not invent missing links.
@@ -44,15 +54,16 @@ Use exactly one of these values for `cv_section`:
 
 In the CV panel, the visible subsection names are:
 
-- `First-author publications & Manuscripts under review`
+- `Manuscripts under review`
+- `Selected publications`
 - `Statistics & Methodology (Co-authored)`
 - `Public Health & Epidemiology (Co-authored)`
 
 The underlying `cv_section` values remain `methodology` and `collaboration`.
 
-## First-author publications
+## Manuscripts under review and selected publications
 
-The first CV subsection is `First-author publications & Manuscripts under review`.
+The first CV subsection is `Manuscripts under review`. The two specified under-review papers are displayed there and numbered independently from `(2)` to `(1)`.
 
 Set:
 
@@ -60,9 +71,17 @@ Set:
 cv_selected: true
 ```
 
-only when Yewen Chen is the first author in the citation. These papers are displayed in the first-author subsection and excluded from the other two CV subsections, so they do not appear twice.
+for papers that should appear in `Selected publications`. These papers are excluded from the Statistics & Methodology and Public Health & Epidemiology co-authored subsections, so they do not appear twice. This flag may also be used for a requested highlighted paper when Chen Y is a coauthor.
 
-Do not set `cv_selected: true` when Chen Y is a middle author or a coauthor who is not first author. Papers without `cv_selected: true` remain in their assigned `cv_section`.
+Selected publication records use:
+
+```yaml
+cv_author_rank: 1        # Chen Y's author position
+cv_sort_year: 2026       # displayed publication year used for ordering
+cv_journal_priority: 100 # larger values appear first within the same rank and year
+```
+
+Selected publications are ordered by Chen Y's author rank (first author first), then by displayed publication year from newest to oldest, and finally by journal priority from highest to lowest when rank and year are tied. Use a higher `cv_journal_priority` for a top or high-impact journal relative to other papers in the same tie group.
 
 ## Status and ordering
 
@@ -108,7 +127,7 @@ Do not change article-to-article spacing when adding a paper unless explicitly r
 2. Confirm the exact title, complete author list, status, venue, publication year, DOI or paper URL, and first author.
 3. Create one `_publications/*.md` record with all required metadata.
 4. Assign `cv_section` and `cv_status`.
-5. Add `cv_selected: true` only if Chen Y is first author.
+5. Add `cv_selected: true` when the paper belongs in Selected publications, and add `cv_author_rank`, `cv_sort_year`, and `cv_journal_priority` for its ordering.
 6. Verify that `paperurl` points to the supplied paper and that optional links are real.
 7. Confirm that the paper appears in the correct Publications subsection and CV subsection.
 8. Confirm that a selected paper is not duplicated in Statistics & Methodology or Public health & Epidemiology.

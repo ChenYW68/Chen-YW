@@ -6,6 +6,8 @@ cv_section: collaboration
 cv_status: published
 cv_selected: true
 cv_author_rank: 3
+cv_sort_year: '2026'
+cv_journal_priority: 90
 permalink: /publication/2026-02-10-LongCOVID-number-1
 excerpt: 'This paper investigated the spatiotemporal patterns of long COVID incidence.'
 date: 2026-02-10

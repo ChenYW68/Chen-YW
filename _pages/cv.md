@@ -108,13 +108,14 @@ Research Paper
     {% assign selected_publication_papers = selected_publication_papers | concat: status_papers %}
   {% endfor %}
   {% assign counter = selected_publication_papers | size %}
-  <ul class="cv-publications">{% for author_rank in (1..5) %}{% assign rank_papers = selected_publication_papers | where: "cv_author_rank", author_rank | sort: "date" | reverse %}{% for post in rank_papers %}
+  {% assign publication_years = "2026,2025,2024,2023" | split: "," %}
+  <ul class="cv-publications">{% for author_rank in (1..5) %}{% for publication_year in publication_years %}{% assign rank_year_papers = selected_publication_papers | where: "cv_author_rank", author_rank | where: "cv_sort_year", publication_year | sort: "cv_journal_priority" | reverse %}{% for post in rank_year_papers %}
     <div class="publication-item">
       <span class="publication-number">({{ counter }})</span>
       {% include archive-single-cv-citation.html %}
     </div>
     {% assign counter = counter | minus: 1 %}
-  {% endfor %}{% endfor %}</ul>
+  {% endfor %}{% endfor %}{% endfor %}</ul>
 
 <h3 class="cv-subsection-title">Statistics &amp; Methodology (Co-authored)</h3>
   {% assign methodology_papers = site.publications | where: "cv_section", "methodology" | where_exp: "post", "post.cv_selected != true" %}

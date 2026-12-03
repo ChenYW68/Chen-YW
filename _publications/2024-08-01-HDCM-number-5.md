@@ -6,6 +6,8 @@ cv_section: methodology
 cv_status: published
 cv_selected: true
 cv_author_rank: 1
+cv_sort_year: '2024'
+cv_journal_priority: 90
 permalink: /publication/2024-08-01-HDCM-number-5
 excerpt: 'This paper developed hierarchical dynamic models with advanced variational Bayes and ensemble algorithm for addressing bias-correction.'
 date: 2024-08-01
