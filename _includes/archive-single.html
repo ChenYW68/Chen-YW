@@ -52,9 +52,9 @@
         {% endif %}
 
     {% if post.excerpt and site.read_more != 'enabled' %}
-    <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</p>
+    <p class="archive__item-excerpt publication-description" itemprop="description">{{ post.excerpt | markdownify }}</p>
     {% elsif post.excerpt and site.read_more == 'enabled' %}
-    <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
+    <p class="archive__item-excerpt publication-description" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
     
 {% assign citation_label = "Recommended citation:" %}
@@ -63,6 +63,7 @@
 {% endif %}
 {% assign slides_label = post.slideslabel | default: "Download Slides" %}
 
+<div class="publication-citation">
 {% if post.citation and post.paperurl and post.slidesurl and post.bibtexurl %}
   <p>{{ citation_label }} {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a> | <a href="{{ post.slidesurl }}">{{ slides_label }}</a> | <a href="{{ post.bibtexurl }}">Download Bibtex</a></p>
 {% elsif post.citation and post.paperurl and post.slidesurl %}
@@ -90,6 +91,7 @@
 {% elsif post.bibtexurl %}
   <p><a href="{{ post.bibtexurl }}">Download Bibtex</a></p>
 {% endif %}
+</div>
 
   </article>
 </div>
