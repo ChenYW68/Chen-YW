@@ -83,7 +83,7 @@ R, C++, SQL, Matlab, SAS
 Research Paper
 ======
 <p><sup>†</sup><em>Co-first author</em>; * <em>Corresponding author</em>.</p>
-<h3 class="cv-subsection-title cv-subsection-title--first">Manuscripts under review</h3>
+<h3 class="cv-subsection-title cv-subsection-title--first">Manuscripts Under Review</h3>
   {% assign selected_papers = site.publications | where: "cv_selected", true %}
   {% assign under_review_statuses = "peer_review,third_round_revision,second_round_revision,first_round_revision" | split: "," %}
   {% assign under_review_papers = "" | split: "" %}
@@ -100,7 +100,7 @@ Research Paper
     {% assign counter = counter | minus: 1 %}
   {% endfor %}{% endfor %}</ul>
 
-<h3 class="cv-subsection-title">Selected publications</h3>
+<h3 class="cv-subsection-title">First- and Co-First-Author Publications</h3>
   {% assign selected_publication_statuses = "accepted,published" | split: "," %}
   {% assign selected_publication_papers = "" | split: "" %}
   {% for status in selected_publication_statuses %}

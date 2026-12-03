@@ -54,16 +54,16 @@ Use exactly one of these values for `cv_section`:
 
 In the CV panel, the visible subsection names are:
 
-- `Manuscripts under review`
-- `Selected publications`
+- `Manuscripts Under Review`
+- `First- and Co-First-Author Publications`
 - `Statistics & Methodology (Co-authored)`
 - `Public Health & Epidemiology (Co-authored)`
 
 The underlying `cv_section` values remain `methodology` and `collaboration`.
 
-## Manuscripts under review and selected publications
+## Manuscripts Under Review and First- and Co-First-Author Publications
 
-The first CV subsection is `Manuscripts under review`. The two specified under-review papers are displayed there and numbered independently from `(2)` to `(1)`.
+The first CV subsection is `Manuscripts Under Review`. The two specified under-review papers are displayed there and numbered independently from `(2)` to `(1)`.
 
 Set:
 
@@ -71,7 +71,7 @@ Set:
 cv_selected: true
 ```
 
-for papers that should appear in `Selected publications`. These papers are excluded from the Statistics & Methodology and Public Health & Epidemiology co-authored subsections, so they do not appear twice. This flag may also be used for a requested highlighted paper when Chen Y is a coauthor.
+for papers that should appear in `First- and Co-First-Author Publications`. These papers are excluded from the Statistics & Methodology and Public Health & Epidemiology co-authored subsections, so they do not appear twice. This flag may also be used for a requested highlighted paper when Chen Y is a coauthor.
 
 Selected publication records use:
 
@@ -81,7 +81,7 @@ cv_sort_year: 2026       # displayed publication year used for ordering
 cv_journal_priority: 100 # larger values appear first within the same rank and year
 ```
 
-Selected publications are ordered by Chen Y's author rank (first author first), then by displayed publication year from newest to oldest, and finally by journal priority from highest to lowest when rank and year are tied. Use a higher `cv_journal_priority` for a top or high-impact journal relative to other papers in the same tie group.
+First- and Co-First-Author Publications are ordered by Chen Y's author rank (first author first), then by displayed publication year from newest to oldest, and finally by journal priority from highest to lowest when rank and year are tied. Use a higher `cv_journal_priority` for a top or high-impact journal relative to other papers in the same tie group.
 
 ## Status and ordering
 
@@ -127,7 +127,7 @@ Do not change article-to-article spacing when adding a paper unless explicitly r
 2. Confirm the exact title, complete author list, status, venue, publication year, DOI or paper URL, and first author.
 3. Create one `_publications/*.md` record with all required metadata.
 4. Assign `cv_section` and `cv_status`.
-5. Add `cv_selected: true` when the paper belongs in Selected publications, and add `cv_author_rank`, `cv_sort_year`, and `cv_journal_priority` for its ordering.
+5. Add `cv_selected: true` when the paper belongs in First- and Co-First-Author Publications, and add `cv_author_rank`, `cv_sort_year`, and `cv_journal_priority` for its ordering.
 6. Verify that `paperurl` points to the supplied paper and that optional links are real.
 7. Confirm that the paper appears in the correct Publications subsection and CV subsection.
 8. Confirm that a selected paper is not duplicated in Statistics & Methodology or Public health & Epidemiology.
