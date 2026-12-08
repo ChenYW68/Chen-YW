@@ -13,6 +13,6 @@ venue: 'XXX'
 slidesurl:
 paperurl:
 bibtexurl:
-citation: 'Fu X, Hu Y, Wang X, <strong>Chen Y</strong>, and Zhang X. (2026). &quot;Scale-free correlation change point detection in high-dimensional dynamic networks.&quot; <i>Peer review</i>. (4/5)'
+citation: 'Fu X, Hu Y<sup><sup>*</sup></sup>, Wang X, <strong>Chen Y</strong>, and Zhang X. (2026). &quot;Scale-free correlation change point detection in high-dimensional dynamic networks.&quot; <i>Peer review</i>. (4/5)'
 ---
 

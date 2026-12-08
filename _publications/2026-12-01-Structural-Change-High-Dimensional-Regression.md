@@ -13,6 +13,6 @@ venue: 'XXX'
 slidesurl:
 paperurl:
 bibtexurl:
-citation: 'Chen W, Hu Y, Jing B, <strong>Chen Y</strong>, Huang X, and Zhou W. (2026). &quot;Structural change in high-dimensional nonparametric regression: testing, attribution, and localization.&quot; <i>Peer review</i>. (4/6)'
+citation: 'Chen W, Hu Y<sup><sup>*</sup></sup>, Jing B, <strong>Chen Y</strong>, Huang X, and Zhou W. (2026). &quot;Structural change in high-dimensional nonparametric regression: testing, attribution, and localization.&quot; <i>Peer review</i>. (4/6)'
 ---
 
