@@ -35,7 +35,7 @@ Principal Investigators: Andreas Handel and Ye Shen<br>
 Project Details: <a href="https://reporter.nih.gov/project-details/11274510" target="_blank" rel="noopener noreferrer">NIH RePORTER</a><br>
 Role &amp; Contribution: **Primary Grant Writer** — As a postdoctoral researcher, co-developed specific aims, co-led preliminary data analyses, and co-drafted the statistical methodology and study design.
 
-**National Science Foundation of China (NSF, Grant Number: 12661056)**<br>
+**National Science Foundation of China (Grant Number: 12661056)**<br>
 *Statistical modeling of road network macroscopic fundamental diagrams and structural characterization of traffic anomalies in random fields* (2027–2030)<br>
 Principal Investigator: Yao Hu<br>
 Role &amp; Contribution: **Key Personnel** — Co-lead theoretical development and statistical modeling of Network Macroscopic Fundamental Diagrams (NMFD), and contribute to change-point detection methodology for traffic anomaly characterization.
