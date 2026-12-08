@@ -26,6 +26,20 @@ Department of Epidemiology and Biostatistics, University of Georgia, USA
 Ph.D. in Statistics<br>
 School of Mathematics, Sun Yat-sen University, China
 
+Grant Experience
+======
+
+**NIH R01 (Grant Number: R01AI196741)**<br>
+*Novel approaches to predict strength and breadth of influenza vaccine response* (2026–2031)<br>
+Principal Investigators (MPIs): Andreas Handel and Ye Shen<br>
+Project Details: <a href="https://reporter.nih.gov/project-details/11274510" target="_blank" rel="noopener noreferrer">NIH RePORTER</a><br>
+Role &amp; Contribution: **Primary Grant Writer** — As a postdoctoral researcher, co-developed Specific Aims, co-led preliminary data analyses, and co-drafted the statistical methodology and study design.
+
+**National Science Foundation of China (NSF, Grant Number: 12661056)**<br>
+*Statistical Modeling of Road Network Macroscopic Fundamental Diagrams and Structural Characterization of Traffic Anomalies in Random Fields* (2027–2030)<br>
+Principal Investigator: Yao Hu<br>
+Role: **Key Personnel** — Co-lead theoretical development and statistical modeling of Network Macroscopic Fundamental Diagrams (NMFD), and contribute to change-point detection methodology for traffic anomaly characterization.
+
 <!--
 Education
 ======
