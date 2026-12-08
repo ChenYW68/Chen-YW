@@ -13,6 +13,6 @@ venue: 'XXX'
 slidesurl:
 paperurl:
 bibtexurl:
-citation: 'Fu X, Hu Y<sup><sup>*</sup></sup>, Jing B, and <strong>Chen Y</strong>. (2026). &quot;Nonparametric change-point detection in high-dimensional time series via rank-bridge geometry.&quot; <i>Peer review</i>. (4/4)'
+citation: 'Fu X, Hu Y<sup>*</sup>, Jing B, and <strong>Chen Y</strong>. (2026). &quot;Nonparametric change-point detection in high-dimensional time series via rank-bridge geometry.&quot; <i>Peer review</i>. (4/4)'
 ---
 
