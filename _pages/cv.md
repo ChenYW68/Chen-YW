@@ -80,7 +80,7 @@ Academic Interest
 
 Review Activity 
 ======
-**Statistics, Public Health &amp; Epidemiology:** *Computational Statistics &amp; Data Analysis*, *PLOS Neglected Tropical Diseases*, *BMC Public Health*, *Aerosol and Air Quality Research*, *Biostatistics &amp; Epidemiology*, *Public Policy Journal*
+**Statistics &amp; Public Health:** *Computational Statistics &amp; Data Analysis*, *PLOS Neglected Tropical Diseases*, *BMC Public Health*, *Aerosol and Air Quality Research*, *Biostatistics &amp; Epidemiology*, *Public Policy Journal*
 
 **Computational Science:** *Applied Soft Computing*
 
