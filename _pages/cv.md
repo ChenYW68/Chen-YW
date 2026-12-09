@@ -91,7 +91,7 @@ R, C++, SQL, Matlab, SAS
 
 Research Paper
 ======
-<p><sup>†</sup><em>Co-first author</em>; * <em>Corresponding author</em>.</p>
+<p><sup>†</sup><em>Co-first author</em>; <sup>*</sup> <em>Corresponding author</em>.</p>
 <h3 class="cv-subsection-title cv-subsection-title--first">Manuscripts Under Review</h3>
   {% assign selected_papers = site.publications | where: "cv_selected", true %}
   {% assign under_review_statuses = "peer_review,third_round_revision,second_round_revision,first_round_revision" | split: "," %}
