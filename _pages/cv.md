@@ -30,8 +30,7 @@ Grant Experience
 ======
 
 **NIH R01** (Grant Number: R01AI196741; Principal Investigators: Andreas Handel and Ye Shen)<br>
-*Novel approaches to predict strength and breadth of influenza vaccine response* (2026–2031)<br>
-Project Details: <a href="https://reporter.nih.gov/project-details/11274510" target="_blank" rel="noopener noreferrer">NIH RePORTER</a><br>
+[*Novel approaches to predict strength and breadth of influenza vaccine response*](https://reporter.nih.gov/project-details/11274510) (2026–2031)<br>
 Role &amp; Contribution: **Primary Grant Writer** — As a postdoctoral researcher, co-developed specific aims, co-led preliminary data analyses, and co-drafted the statistical methodology and study design.
 
 **National Science Foundation of China** (Grant Number: 12661056; Principal Investigator: Yao Hu)<br>
