@@ -40,6 +40,11 @@ Role &amp; Contribution: **Primary Grant Writer** — As a postdoctoral research
 Principal Investigator: Yao Hu<br>
 Role &amp; Contribution: **Key Personnel** — Co-lead theoretical development and statistical modeling of Network Macroscopic Fundamental Diagrams (NMFD), and contribute to change-point detection methodology for traffic anomaly characterization.
 
+**National Science Foundation of China (Grant Number: 12161016)**<br>
+*Statistical model diagnostics for road traffic data: theory and applications* (2022–2025)<br>
+Principal Investigator: Yao Hu<br>
+Role &amp; Contribution: **Key Personnel** — Co-led statistical modeling for spatiotemporal traffic data and statistical data fusion.
+
 <!--
 Education
 ======
