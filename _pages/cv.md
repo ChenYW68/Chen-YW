@@ -40,7 +40,7 @@ Role &amp; Contribution: **Key Personnel** — Co-lead theoretical development a
 
 **National Science Foundation of China** (Grant Number: 12161016; Principal Investigator: Yao Hu)<br>
 *Statistical model diagnostics for road traffic data: theory and applications* (2022–2025)<br>
-Role &amp; Contribution: **Key Personnel** — Co-led statistical modeling for spatiotemporal traffic data and statistical data fusion.
+Role &amp; Contribution: **Key Personnel** — Contributed to spatiotemporal statistical modeling and statistical data fusion for road traffic diagnostics.
 
 <!--
 Education
